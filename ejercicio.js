@@ -8,14 +8,19 @@ function listaNumeros(){
 
 function activar(numEjercicio){
 
-    if (numEjercicio == 1){
-        listaNumeros();
-    }
-    else if (numEjercicio == 2){
-        listaNumerosReversa();
-    }
-    else if (numEjercicio == 3){
-        listaNumerosImpares();
+    switch (numEjercicio) {
+        case 1:
+            listaNumeros();
+            break;
+        case 2:
+            listaNumerosReversa();
+            break;
+        case 3:
+            listaNumerosImpares();
+            break;
+        case 4:
+            listaNumerosPares();
+            break;
     }
 }
 
@@ -27,6 +32,12 @@ function listaNumerosReversa(){
 
 function listaNumerosImpares(){
     for(let i = 1; i < 9; i += 2){
+        console.log(i);
+    }
+}
+
+function listaNumerosPares(){
+    for(let i = 2; i <= 10; i += 2){
         console.log(i);
     }
 }
